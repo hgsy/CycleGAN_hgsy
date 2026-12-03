@@ -16,7 +16,10 @@ class CycleGANDataset(Dataset):
 
     def __getitem__(self, index):
         img_path = os.path.join(self.data_dir, self.data_dir[index])
-        img = Image.open(img_path).convert('RGB')
+
+        with Image.open(img_path) as image:
+            img = image.convert('RGB')
+        
         if self.transform is not None:
             img = self.transform(img)
 
