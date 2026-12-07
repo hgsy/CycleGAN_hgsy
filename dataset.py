@@ -23,7 +23,7 @@ class CycleGANDataset(Dataset):
         return len(self.imgs)
 
     def __getitem__(self, index):
-        img_path = os.path.join(self.data_dir, self.data_dir[index])
+        img_path = os.path.join(self.data_dir, self.imgs[index])
 
         with Image.open(img_path) as image:
             img = image.convert('RGB')
