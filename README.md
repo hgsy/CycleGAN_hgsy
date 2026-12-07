@@ -26,7 +26,7 @@ CycleGAN은 서로 짝지어지지 않은 이미지 데이터를 이용하여
 
 ## 실행 방법
 
-1. 필요한 Python 라이브러리를 설치합니다.
-2. 학습 데이터셋을 준비합니다.
-3. cyclegan.ipynb 파일을 실행합니다.
-4. 학습 결과 이미지를 확인합니다.
+1. 필요한 라이브러리를 설치합니다: `pip install torch torchvision numpy pillow matplotlib tqdm jupyter`
+2. 사과 이미지를 `data/apple2orange/apple2orange/trainA`에, 오렌지 이미지를 `data/apple2orange/apple2orange/trainB`에 준비합니다.
+3. Jupyter에서 `cyclegan.ipynb`를 열고 셀을 순서대로 실행합니다.
+4. 학습 중 생성된 샘플 이미지는 `images/` 폴더에서 확인합니다.
